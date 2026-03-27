@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+
+{% block title %}Menu - Djaheking{% endblock %}
+
+{% block content %}
+<!-- Side decorative panels -->
+<div class="side-panel side-panel-left"></div>
+<div class="side-panel side-panel-right"></div>
+
+<div class="menu-page">
+    <div class="menu-header">
+        <h1>OUR MENU</h1>
+    </div>
+
+    <div class="menu-container">
+        <!-- Card 1 -->
+        <div class="menu-card">
+            <div class="menu-card-image">
+                <img src="{{ url_for('static', filename='images/djaheking_200gram.jpg') }}" 
+                     alt="D'jaheking 200 gram">
+            </div>
+            <div class="menu-card-body">
+                <h3 class="menu-card-title">D'jaheking 200 gram</h3>
+                <p class="menu-card-description">
+                    DJaheking bubuk dengan rasa hangayang mengahrka
+                </p>
+                <div class="menu-card-rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="menu-card">
+            <div class="menu-card-image">
+                <img src="{{ url_for('static', filename='images/djaheking_100gram.jpg') }}" 
+                     alt="D'jaheking 100 gram">
+            </div>
+            <div class="menu-card-body">
+                <h3 class="menu-card-title">D'jaheking 100 gram</h3>
+                <p class="menu-card-description">
+                    DJaheking bubuk dengan rasa hangayang mengahrka
+                </p>
+                <div class="menu-card-rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="menu-card">
+            <div class="menu-card-image">
+                <img src="{{ url_for('static', filename='images/djaheking_25gram.jpg') }}" 
+                     alt="D'jaheking 25 gram">
+            </div>
+            <div class="menu-card-body">
+                <h3 class="menu-card-title">D'jaheking 25 gram</h3>
+                <p class="menu-card-description">
+                    DJaheking bubuk dengan rasa hangayang mengahrka
+                </p>
+                <div class="menu-card-rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

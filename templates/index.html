@@ -1,0 +1,193 @@
+{% extends "base.html" %}
+
+{% block title %}Djaheking - Drink for your life{% endblock %}
+
+{% block content %}
+<!-- Home Section -->
+<section id="home" class="hero-section animate-on-scroll">
+    <div class="decorative-circle circle-1"></div>
+    <div class="decorative-circle circle-2"></div>
+    
+    <div class="hero-content">
+        <h1 class="hero-title">Djaheking</h1>
+        <h2 class="hero-subtitle">Drink for your life</h2>
+        <p class="hero-description">
+            Minuman jahe sehat & nikmat, cocok untuk segala suasana. 
+            Nikmati kehangatan alami dalam setiap tegukan. Dibuat dari bahan alami terbaik untuk kesehatan Anda.
+        </p>
+        <a href="#menu" class="cta-button">Explore Menu</a>
+    </div>
+
+    <div class="hero-image">
+        <div class="product-showcase">
+            <img src="{{ url_for('static', filename='images/home.jpg') }}" 
+                 alt="Djaheking Products" 
+                 class="product-image">
+        </div>
+    </div>.x
+</section>
+
+<!-- Menu Section -->
+<section id="menu" class="menu-section animate-on-scroll">
+    <div class="menu-header">
+        <h1>our Product</h1>
+        <p>Rasakan kehangatan Jahe dan khasiat dari dari Rempah Rempah Nusantara Dalam satu kemasan<p>
+    </div>
+
+    <div class="menu-container">
+        <!-- Card 1 --> 
+        <div class="menu-card">
+            <div class="menu-card-image">
+                <img src="{{ url_for('static', filename='images/200_gram.jpg') }}" 
+                     alt="D'jaheking 200 gram">
+            </div>
+            <div class="menu-card-body">
+                <h3 class="menu-card-title">D'jaheking 200 gram</h3>
+                <p class="menu-card-description">
+                    Bubuk jahe premium dengan rasa hangat yang menyegarkan, ideal untuk keluarga besar. Kaya antioksidan!
+                </p>
+                <div class="menu-card-price">Rp 30.000</div>
+                <div class="menu-card-rating">
+                    <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                </div>
+                <a href="#contact" class="menu-cta">Order Now</a>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="menu-card">
+            <div class="menu-card-image">
+                <img src="{{ url_for('static', filename='images/100_gram.jpg') }}" 
+                     alt="D'jaheking 100 gram">
+            </div>
+            <div class="menu-card-body">
+                <h3 class="menu-card-title">D'jaheking 100 gram</h3>
+                <p class="menu-card-description">
+                    Porsi sedang untuk kebutuhan harian, dengan aroma jahe segar yang menenangkan. Cocok untuk teh hangat!
+                </p>
+                <div class="menu-card-price">Rp 15.000</div>
+                <div class="menu-card-rating">
+                    <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">☆</span>
+                </div>
+                <a href="#contact" class="menu-cta">Order Now</a>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="menu-card">
+            <div class="menu-card-image">
+                <img src="{{ url_for('static', filename='images/25_gram.jpg') }}" 
+                     alt="D'jaheking 25 gram">
+            </div>
+            <div class="menu-card-body">
+                <h3 class="menu-card-title">D'jaheking 25 gram</h3>
+                <p class="menu-card-description">
+                    Ukuran trial untuk pemula, rasa jahe autentik yang kuat. Sempurna untuk dicoba pertama kali!
+                </p>
+                <div class="menu-card-price">Rp 30.000</div>
+                <div class="menu-card-rating">
+                    <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">☆</span>
+                </div>
+                <a href="#contact" class="menu-cta">Order Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="ingredient" class="ingredient-section animate-on-scroll">
+    <div class="container">
+        <!-- CARD WRAPPER -->
+        <div class="komposisi-card">
+            <div class="content-wrapper">
+                <!-- Circular Composition (KIRI) -->
+                <div class="composition-circle">
+                    <div class="center-image">
+                        <img src="{{ url_for('static', filename='images/jahe-center.png') }}" alt="Daheking">
+                    </div>
+
+                    <div class="ingredient" data-ingredient="jahe">
+                        <div class="ingredient-circle">
+                            <img src="{{ url_for('static', filename='images/jahe.png') }}" alt="Jahe">
+                        </div>
+                        <div class="ingredient-name">Jahe</div>
+                    </div>
+
+                    <div class="ingredient" data-ingredient="gula-aren">
+                        <div class="ingredient-circle">
+                            <img src="{{ url_for('static', filename='images/gula-aren.png') }}" alt="Gula Aren">
+                        </div>
+                        <div class="ingredient-name">Gula Aren</div>
+                    </div>
+
+                    <div class="ingredient" data-ingredient="kayu-manis">
+                        <div class="ingredient-circle">
+                            <img src="{{ url_for('static', filename='images/kayu-manis.png') }}" alt="Kayu Manis">
+                        </div>
+                        <div class="ingredient-name">Kayu Manis</div>
+                    </div>
+
+                    <div class="ingredient" data-ingredient="sereh">
+                        <div class="ingredient-circle">
+                            <img src="{{ url_for('static', filename='images/sereh.png') }}" alt="Sereh">
+                        </div>
+                        <div class="ingredient-name">Sereh</div>
+                    </div>
+
+                    <div class="ingredient" data-ingredient="kencur">
+                        <div class="ingredient-circle">
+                            <img src="{{ url_for('static', filename='images/kencur.png') }}" alt="Kencur">
+                        </div>
+                        <div class="ingredient-name">Kencur</div>
+                    </div>
+
+                    <div class="ingredient" data-ingredient="kunyit">
+                        <div class="ingredient-circle">
+                            <img src="{{ url_for('static', filename='images/kunyit.png') }}" alt="Kunyit">
+                        </div>
+                        <div class="ingredient-name">Kunyit</div>
+                    </div>
+
+                    <div class="ingredient" data-ingredient="madu">
+                        <div class="ingredient-circle">
+                            <img src="{{ url_for('static', filename='images/madu.png') }}" alt="Madu">
+                        </div>
+                        <div class="ingredient-name">Madu</div>
+                    </div>
+
+                    <div class="ingredient" data-ingredient="cengkeh">
+                        <div class="ingredient-circle">
+                            <img src="{{ url_for('static', filename='images/cengkeh.png') }}" alt="Cengkeh">
+                        </div>
+                        <div class="ingredient-name">Cengkeh</div>
+                    </div>
+                </div>
+
+                <!-- Benefits Panel (KANAN) dengan Judul di Atas -->
+                <div class="benefits-panel">
+                    <!-- JUDUL KOMPOSISI DI SINI (KANAN ATAS) -->
+                    <h1 class="komposisi-title-inside">Ingredients</h1>
+                    
+                    <p class="instruction">👆 Klik komposisi di samping untuk melihat manfaatnya</p>
+                    
+                    <div id="benefitsContainer"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- About Section -->
+<section id="about" class="about-section animate-on-scroll">
+    <div class="khasiat">
+        <h1 class="section-title">About Djaheking</h1>
+        <p class="about-text">
+           khsiat djaheking sanagt banaaynak daiantaranya banyak sekali yang enka yaitu habbatusauda dan yang lqain ain yang eneka lorem
+            ipsum dolor si amet 
+        </p>
+        <div class="khasiat-image">
+            <img src="{{ url_for('static', filename='images/home.jpg') }}" alt="About Djaheking">
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,78 @@
+<!-- Section Komposisi untuk dimasukkan ke index.html -->
+<section id="komposisi" class="komposisi-section animate-on-scroll">
+    <div class="container">
+        <h1 class="komposisi-title">Komposisi</h1>
+        
+        <div class="content-wrapper">
+            <!-- Circular Composition -->
+            <div class="composition-circle">
+                <div class="center-image">
+                    <img src="{{ url_for('static', filename='images/jahe-center.png') }}" alt="Daheking">
+                </div>
+
+                <div class="ingredient" data-ingredient="jahe">
+                    <div class="ingredient-circle">
+                        <img src="{{ url_for('static', filename='images/jahe.png') }}" alt="Jahe">
+                    </div>
+                    <div class="ingredient-name">Jahe</div>
+                </div>
+
+                <div class="ingredient" data-ingredient="gula-aren">
+                    <div class="ingredient-circle">
+                        <img src="{{ url_for('static', filename='images/gula-aren.png') }}" alt="Gula Aren">
+                    </div>
+                    <div class="ingredient-name">Gula Aren</div>
+                </div>
+
+                <div class="ingredient" data-ingredient="kayu-manis">
+                    <div class="ingredient-circle">
+                        <img src="{{ url_for('static', filename='images/kayu-manis.png') }}" alt="Kayu Manis">
+                    </div>
+                    <div class="ingredient-name">Kayu Manis</div>
+                </div>
+
+                <div class="ingredient" data-ingredient="sereh">
+                    <div class="ingredient-circle">
+                        <img src="{{ url_for('static', filename='images/sereh.png') }}" alt="Sereh">
+                    </div>
+                    <div class="ingredient-name">Sereh</div>
+                </div>
+
+                <div class="ingredient" data-ingredient="kencur">
+                    <div class="ingredient-circle">
+                        <img src="{{ url_for('static', filename='images/kencur.png') }}" alt="Kencur">
+                    </div>
+                    <div class="ingredient-name">Kencur</div>
+                </div>
+
+                <div class="ingredient" data-ingredient="kunyit">
+                    <div class="ingredient-circle">
+                        <img src="{{ url_for('static', filename='images/kunyit.png') }}" alt="Kunyit">
+                    </div>
+                    <div class="ingredient-name">Kunyit</div>
+                </div>
+
+                <div class="ingredient" data-ingredient="madu">
+                    <div class="ingredient-circle">
+                        <img src="{{ url_for('static', filename='images/madu.png') }}" alt="Madu">
+                    </div>
+                    <div class="ingredient-name">Madu</div>
+                </div>
+
+                <div class="ingredient" data-ingredient="cengkeh">
+                    <div class="ingredient-circle">
+                        <img src="{{ url_for('static', filename='images/cengkeh.png') }}" alt="Cengkeh">
+                    </div>
+                    <div class="ingredient-name">Cengkeh</div>
+                </div>
+            </div>
+
+            <!-- Benefits Panel -->
+            <div class="benefits-panel">
+                <p class="instruction">👆 Klik komposisi di samping untuk melihat manfaatnya</p>
+                
+                <div id="benefitsContainer"></div>
+            </div>
+        </div>
+    </div>
+</section>
